@@ -25,3 +25,18 @@ tests/test_core.py
 ```
 python -c "from sishanchuang.core import render"
 ```
+
+---
+
+<!-- daotong-oss -->
+## Open Source · 开源信息
+
+**English**: 四扇窗 (sishanchuang) — part of the ZONGYUAN Daotong operator suite. 展示矩阵体：哲学、理论、代码、成果四窗同墙，各窗所见不同而墙体为一。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
+
+- **License / 许可证**: MIT
+- **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
+- **算子 / Operators**: `sishanchuang.render.v1`
+- **MCP 工具 / Tools**: `render`
+- **关键词 / Keywords**: 道统、宗源、MCP、Model-Context-Protocol、AI-Agent、算子、ZONGYUAN、sishanchuang、四扇窗
+- **总目录 / Catalog**: https://www.huodouai.com/daotong/ ｜ [机器可读目录](https://www.huodouai.com/daotong/daotong-catalog.json) ｜ [Agent 入口](https://www.huodouai.com/daotong/llms.txt)
+- **仓库 / Repos**: https://cnb.cool/zongyuanroot/sishanchuang
