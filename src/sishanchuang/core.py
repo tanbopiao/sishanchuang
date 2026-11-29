@@ -10,3 +10,6 @@ def render(windows: Dict[str, str]) -> Dict[str, Any]:
     wall = {w: windows.get(w, "") for w in WINDOWS}
     missing = [w for w in WINDOWS if not wall[w]]
     return {"wall": wall, "complete": not missing, "missing": missing}
+
+DISPATCH = {"render": render}
+TOOLS_META = {"render": {"desc": "四扇窗同墙渲染", "schema": {"type": "object", "properties": {"windows": {"type": "object"}}, "required": ["windows"]}}}
