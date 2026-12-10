@@ -33,7 +33,9 @@ python -c "from sishanchuang.core import render"
 
 **English**: 四扇窗 (sishanchuang) — part of the ZONGYUAN Daotong operator suite. 展示矩阵体：哲学、理论、代码、成果四窗同墙，各窗所见不同而墙体为一。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
 
-- **License / 许可证**: MIT
+- - **Brand / 品牌**: 火斗云智AIOS (Huodou CloudAI AIOS) · 深圳市火斗技术服务有限公司 · https://www.huodouai.com/
+
+**License / 许可证**: MIT
 - **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
 - **算子 / Operators**: `sishanchuang.render.v1`
 - **MCP 工具 / Tools**: `render`
