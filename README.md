@@ -59,3 +59,15 @@ python -c "from sishanchuang.core import render"
 
 <p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
 <!-- PORTAL:END -->
+
+
+## FAQ
+
+**What is sishanchuang?**
+四扇窗 sishanchuang (sishanchuang) — 展示矩阵体：同一体系从哲学、理论、代码、成果四扇窗看，渲染即把四窗组织到同一面墙上. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
